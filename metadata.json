@@ -1,0 +1,6 @@
+{
+  "name": "Meridian — Independent Global & East African Journalism",
+  "description": "An independent international digital news platform delivering in-depth reporting, investigations, data journalism, and multimedia coverage across Kenya, Africa, and the world.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

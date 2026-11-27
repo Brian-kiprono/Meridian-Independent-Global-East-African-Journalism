@@ -1,0 +1,1392 @@
+{
+  "articles": [
+    {
+      "id": "art-nairobi-transit",
+      "slug": "nairobi-commuter-rail-electric-corridors-2026",
+      "title": "Nairobi’s Transit Reckoning: Can Electric Bus Lanes and Commuter Rail Outrun Gridlock?",
+      "subheadline": "City planners and Treasury auditors weigh capital costs against daily productivity losses across East Africa’s fastest-growing metropolitan corridor.",
+      "summary": "As daily commuter trips across the Nairobi metropolitan region cross 4.6 million, new bus rapid transit lanes and rehabilitated meter-gauge rail spurs face a decisive financing test.",
+      "category": "kenya",
+      "subcategory": "Infrastructure",
+      "africaSubregion": "Kenya",
+      "format": "report",
+      "status": "published",
+      "featuredRank": "lead",
+      "editorsPick": true,
+      "mostReadRank": 1,
+      "authorId": "auth-wanjiku",
+      "publishedAt": "2026-11-27T06:40:00Z",
+      "updatedAt": "2026-11-27T08:10:00Z",
+      "readingTimeMinutes": 7,
+      "heroImage": "/src/assets/images/lead_nairobi_skyline_1795798550245.jpg",
+      "heroAlt": "Nairobi skyline at dusk showing elevated highway traffic beside leafy acacia trees under twilight clouds",
+      "heroCaption": "Evening traffic along Nairobi’s central transport spine as elevated corridors intersect commuter arteries.",
+      "heroCredit": "Meridian Editorial Archive / Demonstration Plate",
+      "fallbackTheme": "kenya",
+      "tags": [
+        "Nairobi",
+        "Kenya",
+        "Urban Transit",
+        "Public Finance",
+        "East Africa"
+      ],
+      "keyStats": [
+        {
+          "label": "Estimated Daily Trips",
+          "value": "4.6M",
+          "context": "Illustrative metropolitan travel demand baseline"
+        },
+        {
+          "label": "Average Peak Delay",
+          "value": "68 min",
+          "context": "Reported across major arterial corridors"
+        },
+        {
+          "label": "Grid Renewable Share",
+          "value": "86%",
+          "context": "National geothermal, hydro, and wind generation mix"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Before dawn along Thika Road and Mombasa Road, thousands of commuters board 33-seat buses and commuter trains bound for central Nairobi. For more than a decade, elevated expressways have eased airport transit for private motorists while leaving high-capacity public corridors straining to absorb rapid urban growth."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now, county transport authorities and national Treasury planners are confronting a structural choice: whether to prioritize dedicated electric bus rapid transit (BRT) lanes paired with off-peak freight scheduling, or commit scarce sovereign guarantees to heavy rail extensions."
+        },
+        {
+          "type": "heading",
+          "text": "Why Electric Fleets Rely on Kenya’s Geothermal Advantage"
+        },
+        {
+          "type": "paragraph",
+          "text": "Unlike cities that must import diesel or charge electric buses on coal-heavy grids, Nairobi draws power from a national system anchored by Rift Valley geothermal wells and Lake Turkana wind turbines. Transport economists note that night-time depot charging absorbs surplus baseload capacity that otherwise goes curtailed."
+        },
+        {
+          "type": "chart",
+          "chartType": "bar",
+          "title": "Commuter Mode Share vs. Capital Cost per Kilometre",
+          "subtitle": "Illustrative planning comparison across Nairobi urban transport options",
+          "unit": "USD Millions / km",
+          "source": "Meridian Demonstration Transport Model (Illustrative Dataset)",
+          "dateLabel": "November 2026",
+          "isIllustrative": true,
+          "explanatoryNote": "Dedicated BRT lanes with signal priority deliver high passenger throughput at a fraction of elevated viaduct capital costs, though integration with last-mile pedestrian walkways remains decisive.",
+          "primaryLabel": "Est. Capital Cost ($M/km)",
+          "secondaryLabel": "Peak Riders (k/hr)",
+          "data": [
+            {
+              "label": "Dedicated BRT",
+              "value": 6.4,
+              "secondaryValue": 18
+            },
+            {
+              "label": "Meter-Gauge Upgrade",
+              "value": 11.2,
+              "secondaryValue": 22
+            },
+            {
+              "label": "Elevated Viaduct",
+              "value": 38.5,
+              "secondaryValue": 9
+            },
+            {
+              "label": "Light Rail Line",
+              "value": 29,
+              "secondaryValue": 24
+            }
+          ]
+        },
+        {
+          "type": "pullquote",
+          "quote": "Every shilling spent widening mixed-traffic asphalt buys roughly four years of relief before induced demand fills the lanes again.",
+          "attribution": "Urban Mobility Review · Meridian Demonstration Briefing"
+        },
+        {
+          "type": "heading",
+          "text": "Integrating Informal Operators Into Formal Timetables"
+        },
+        {
+          "type": "paragraph",
+          "text": "Any lasting reform must reckon with the cooperative matatu sector, which employs tens of thousands of drivers, conductors, and mechanics across the metropolitan counties. Pilot cashless fare clearinghouses have shown higher daily predictability when routes are pooled rather than raced for individual passengers."
+        },
+        {
+          "type": "map",
+          "title": "East African Transport & Energy Corridors",
+          "subtitle": "Interactive regional desk view linking Mombasa, Nairobi, Turkana, Kigali, and continental nodes",
+          "source": "Meridian Geographic Desk (Illustrative Map)",
+          "isIllustrative": true
+        }
+      ],
+      "relatedIds": [
+        "art-turkana-grid",
+        "art-mombasa-investigation",
+        "art-geneva-climate"
+      ],
+      "comments": [
+        {
+          "id": "cmt-1",
+          "authorName": "Grace Muthoni",
+          "authorLocation": "Kilimani, Nairobi",
+          "createdAt": "2026-11-27T07:55:00Z",
+          "body": "Pedestrian bridges and safe cycling paths along Ngong Road matter just as much as new buses. Without safe feeder paths, commuters still hesitate to switch.",
+          "status": "approved"
+        }
+      ],
+      "isDemonstration": true,
+      "editionNote": "Meridian Demonstration Edition — Illustrative editorial report for platform showcase."
+    },
+    {
+      "id": "art-turkana-grid",
+      "slug": "rift-valley-clean-grid-corridor",
+      "title": "Wind Across the Rift: How Northern Kenya’s Turbines Are Reshaping East African Power Trade",
+      "subheadline": "High-voltage transmission upgrades between Loiyangalani, Suswa, and regional interconnectors promise steadier dispatch—if curtailment bottlenecks are cleared.",
+      "summary": "From the volcanic ridges above Lake Turkana to new substation switchgear in Suswa, engineers are calibrating how steady nocturnal winds balance daytime solar and regional industrial demand.",
+      "category": "environment",
+      "subcategory": "Clean Energy",
+      "africaSubregion": "Kenya",
+      "format": "report",
+      "status": "published",
+      "featuredRank": "secondary",
+      "editorsPick": true,
+      "mostReadRank": 2,
+      "authorId": "auth-omondi",
+      "publishedAt": "2026-11-27T05:30:00Z",
+      "readingTimeMinutes": 6,
+      "heroImage": "/src/assets/images/africa_turkana_wind_1795798549408.jpg",
+      "heroAlt": "White wind turbines spanning northern Kenya terracotta plains beneath sunrise hills",
+      "heroCaption": "Wind turbines along the Turkana corridor operate on strong nocturnal desert-lake thermal currents.",
+      "heroCredit": "Meridian Editorial Archive / Demonstration Plate",
+      "fallbackTheme": "climate",
+      "tags": [
+        "Kenya",
+        "Turkana",
+        "Renewable Energy",
+        "Environment",
+        "East Africa"
+      ],
+      "keyStats": [
+        {
+          "label": "Capacity Factor Target",
+          "value": "58%",
+          "context": "High-wind corridor nocturnal peak profile"
+        },
+        {
+          "label": "Transmission Line",
+          "value": "438 km",
+          "context": "High-voltage corridor linking Loiyangalani south"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Shortly after midnight, while office towers in Nairobi sit quiet, cold air spilling off the Ethiopian highlands collides with warm air rising over Lake Turkana. The resulting jet stream turns turbine blades across Marsabit County at speeds rarely matched by coastal wind farms."
+        },
+        {
+          "type": "paragraph",
+          "text": "For years, the central challenge was not generating electrons in the north, but carrying them south without thermal losses or forced curtailment during low-demand hours. New regional interconnectors linking Kenya with Ethiopia, Uganda, and Tanzania are altering that calculus."
+        },
+        {
+          "type": "chart",
+          "chartType": "line",
+          "title": "Illustrative Diurnal Generation Profile Across East African Grid Mix",
+          "subtitle": "Relative megawatt contribution across 24-hour cycle (Illustrative Dataset)",
+          "unit": "Index (0–100)",
+          "source": "Meridian Energy Desk (Illustrative Dataset)",
+          "dateLabel": "November 2026",
+          "isIllustrative": true,
+          "explanatoryNote": "Geothermal output holds steady around the clock, while Turkana wind strengthens overnight—complementing midday solar peaks.",
+          "primaryLabel": "Wind Corridor Output",
+          "secondaryLabel": "Geothermal Baseload",
+          "data": [
+            {
+              "label": "00:00",
+              "value": 88,
+              "secondaryValue": 74
+            },
+            {
+              "label": "04:00",
+              "value": 92,
+              "secondaryValue": 75
+            },
+            {
+              "label": "08:00",
+              "value": 64,
+              "secondaryValue": 74
+            },
+            {
+              "label": "12:00",
+              "value": 49,
+              "secondaryValue": 73
+            },
+            {
+              "label": "16:00",
+              "value": 58,
+              "secondaryValue": 74
+            },
+            {
+              "label": "20:00",
+              "value": 81,
+              "secondaryValue": 75
+            }
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "Grid Storage & Dispatch Readiness: 2020 Baseline vs. 2026 Upgrade",
+          "leftLabel": "2020 Grid Profile",
+          "rightLabel": "2026 Interconnected Profile",
+          "leftDetail": "Isolated regional feeders with limited nocturnal demand absorption and frequent off-peak curtailment.",
+          "rightDetail": "Cross-border synchronous balancing, industrial night tariffs, and battery frequency stabilization.",
+          "leftMetric": "19% Curtailed Peaks",
+          "rightMetric": "4% Curtailed Peaks"
+        }
+      ],
+      "relatedIds": [
+        "art-nairobi-transit",
+        "art-geneva-climate"
+      ],
+      "comments": [],
+      "isDemonstration": true,
+      "editionNote": "Meridian Demonstration Edition — Illustrative energy reporting."
+    },
+    {
+      "id": "art-geneva-climate",
+      "slug": "geneva-sovereign-debt-climate-resilience-accord",
+      "title": "In Geneva, Debt-for-Climate Clauses Move From Conference Margins to Bond Covenants",
+      "subheadline": "Negotiators and multilateral development banks test standardized pause mechanisms that suspend debt service after severe droughts or floods.",
+      "summary": "Finance ministries from African and island nations pressed bondholders in Geneva to make climate-resilient debt clauses routine rather than bespoke diplomatic concessions.",
+      "category": "world",
+      "subcategory": "Diplomacy",
+      "format": "report",
+      "status": "published",
+      "featuredRank": "secondary",
+      "editorsPick": true,
+      "mostReadRank": 3,
+      "authorId": "auth-lindqvist",
+      "publishedAt": "2026-11-27T04:15:00Z",
+      "readingTimeMinutes": 6,
+      "heroImage": "/src/assets/images/world_geneva_diplomacy_1795798549716.jpg",
+      "heroAlt": "Oak-paneled multilateral assembly chamber in Geneva with delegate microphones under skylight",
+      "heroCaption": "Multilateral delegates convened in Geneva to standardize climate-triggered debt pause covenants.",
+      "heroCredit": "Meridian Editorial Archive / Demonstration Plate",
+      "tags": [
+        "Geneva",
+        "World",
+        "Climate Finance",
+        "Sovereign Debt",
+        "Multilateral"
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Inside a wood-paneled committee room overlooking Lake Geneva, central bank lawyers spent three days arguing over six lines of boilerplate legal text. If adopted broadly, those lines would automatically defer sovereign principal repayments whenever verified rainfall deficits or cyclone damage cross pre-agreed thresholds."
+        },
+        {
+          "type": "pullquote",
+          "quote": "Emergency liquidity only prevents fiscal scarring when it arrives in the first thirty days after a shock—not after eighteen months of restructuring talks.",
+          "attribution": "Geneva Multilateral Working Note · Demonstration Edition"
+        },
+        {
+          "type": "chart",
+          "chartType": "donut",
+          "title": "Illustrative Allocation of Adaptation Financing Instruments",
+          "subtitle": "Share by financing mechanism across sample emerging-market frameworks",
+          "unit": "% Share",
+          "source": "Meridian Demonstration Finance Dataset",
+          "dateLabel": "November 2026",
+          "isIllustrative": true,
+          "explanatoryNote": "Concessional loans still outpace direct adaptation grants, underscoring why automatic debt-service pauses remain central to fiscal negotiations.",
+          "primaryLabel": "Share (%)",
+          "data": [
+            {
+              "label": "Concessional Loans",
+              "value": 46
+            },
+            {
+              "label": "Adaptation Grants",
+              "value": 24
+            },
+            {
+              "label": "Green Sovereign Bonds",
+              "value": 18
+            },
+            {
+              "label": "Risk Guarantees",
+              "value": 12
+            }
+          ]
+        }
+      ],
+      "relatedIds": [
+        "art-turkana-grid",
+        "art-nairobi-transit"
+      ],
+      "comments": [],
+      "isDemonstration": true,
+      "editionNote": "Meridian Demonstration Edition — Illustrative diplomatic coverage."
+    },
+    {
+      "id": "art-photonics-breakthrough",
+      "slug": "silicon-photonics-low-power-data-links",
+      "title": "Light Over Copper: Inside the Optical Cleanrooms Cutting Data-Center Energy Demand",
+      "subheadline": "Researchers are replacing electrical interconnects inside server racks with laser-driven silicon waveguides that shed heat and expand bandwidth.",
+      "summary": "As high-density compute clusters strain regional power grids, co-packaged optical switches promise sharper efficiency gains than transistor shrinks alone.",
+      "category": "technology",
+      "subcategory": "Semiconductors",
+      "format": "explainer",
+      "status": "published",
+      "featuredRank": "developing",
+      "editorsPick": false,
+      "mostReadRank": 4,
+      "authorId": "auth-mensah",
+      "publishedAt": "2026-11-26T18:20:00Z",
+      "readingTimeMinutes": 8,
+      "heroImage": "/src/assets/images/tech_photonics_lab_1795798549283.jpg",
+      "heroAlt": "Optical engineer in cleanroom garment aligning precision silicon photonics lenses",
+      "heroCaption": "Cleanroom calibration of optical waveguide couplings used in next-generation low-power switches.",
+      "heroCredit": "Meridian Editorial Archive / Demonstration Plate",
+      "fallbackTheme": "science",
+      "tags": [
+        "Technology",
+        "Science",
+        "Semiconductors",
+        "Energy Efficiency"
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For half a century, computing progress meant packing more silicon transistors onto smaller squares of wafer. Today, an equally stubborn bottleneck sits between chips: moving vast rivers of data across copper traces wastes energy as heat before calculations even finish."
+        },
+        {
+          "type": "faq",
+          "title": "Explainer: How Silicon Photonics Works",
+          "items": [
+            {
+              "question": "Why do copper wires consume so much power at high speeds?",
+              "answer": "Electrical resistance rises sharply with signal frequency, forcing transceivers to burn extra energy amplifying and cooling signals over distances of even a few centimeters."
+            },
+            {
+              "question": "What changes when photons carry the data inside a package?",
+              "answer": "Microscopic waveguides etched onto silicon wafers route infrared laser pulses with minimal thermal loss, allowing much higher bandwidth density."
+            },
+            {
+              "question": "Why does this matter for emerging cloud hubs in Africa and Europe?",
+              "answer": "Lower cooling demand lets regional data facilities operate reliably in warmer climates while preserving municipal grid headroom."
+            }
+          ]
+        }
+      ],
+      "relatedIds": [
+        "art-science-rift",
+        "art-turkana-grid"
+      ],
+      "comments": [],
+      "isDemonstration": true,
+      "editionNote": "Meridian Demonstration Edition — Technology explainer."
+    },
+    {
+      "id": "art-lamu-archival-coast",
+      "slug": "lamu-coral-stone-conservation-craft-guild",
+      "title": "Carved in Coral and Mangrove: The Lamu Artisans Preserving Seven Centuries of Swahili Architecture",
+      "subheadline": "Facing rising Indian Ocean humidity and modern concrete conversions, master stoneworkers are training a new generation in lime-mortar restoration.",
+      "summary": "In the narrow pedestrian alleys of Lamu Old Town, traditional coral-rag masonry and carved hardwood doors are proving more climate-resilient than contemporary Portland cement.",
+      "category": "culture",
+      "subcategory": "Architecture",
+      "africaSubregion": "Kenya",
+      "format": "report",
+      "status": "published",
+      "featuredRank": "developing",
+      "editorsPick": true,
+      "mostReadRank": 5,
+      "authorId": "auth-hassan",
+      "publishedAt": "2026-11-26T15:00:00Z",
+      "readingTimeMinutes": 6,
+      "heroImage": "/src/assets/images/culture_lamu_coast_1795798549109.jpg",
+      "heroAlt": "Carved coral-stone Swahili archways and historic wooden doors bathed in warm sunlight in Lamu",
+      "heroCaption": "Porous coral-stone arches allow coastal sea breezes to cool interiors naturally without mechanical air conditioning.",
+      "heroCredit": "Meridian Editorial Archive / Demonstration Plate",
+      "tags": [
+        "Lamu",
+        "Kenya",
+        "Culture",
+        "Architecture",
+        "Heritage"
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Step through a carved wooden doorway in Lamu at midday and the temperature drops noticeably. Thick walls built from fossilized coral stone and slaked lime mortar breathe with the coastal monsoon, releasing moisture rather than trapping salt."
+        },
+        {
+          "type": "paragraph",
+          "text": "When hasty repairs seal older buildings in impermeable modern cement, trapped salt crystals slowly fracture the stonework from within. A new coastal apprenticeship guild is documenting centuries-old lime-kiln recipes and timber joinery before master builders retire."
+        },
+        {
+          "type": "timeline",
+          "title": "Swahili Coastal Masonry & Preservation Milestones",
+          "subtitle": "Illustrative historical arc of Lamu architectural stewardship",
+          "events": [
+            {
+              "year": "14th Century",
+              "title": "Coral Rag & Mangrove Boriti Framing",
+              "detail": "Indian Ocean trading towns standardize multi-storey coral-limestone townhouses designed for passive ventilation."
+            },
+            {
+              "year": "2001",
+              "title": "UNESCO World Heritage Inscription",
+              "detail": "Lamu Old Town receives international heritage recognition for intact Swahili urban fabric."
+            },
+            {
+              "year": "2026",
+              "title": "Digital Photogrammetry & Youth Guilds",
+              "detail": "Artisans pair laser-scanned facade archives with traditional lime-plaster training for coastal apprentices."
+            }
+          ]
+        }
+      ],
+      "relatedIds": [
+        "art-nairobi-transit",
+        "art-mombasa-investigation"
+      ],
+      "comments": [],
+      "isDemonstration": true,
+      "editionNote": "Meridian Demonstration Edition — Cultural report."
+    },
+    {
+      "id": "art-mombasa-investigation",
+      "slug": "indian-ocean-cold-chain-port-audit-investigation",
+      "title": "Cold Chain Bottlenecks: Auditing Perishable Export Delays Across Indian Ocean Gateways",
+      "subheadline": "Shipping manifests and customs dwell-time logs reveal how uncoordinated inspection handoffs erode margins for horticultural growers.",
+      "summary": "An editorial examination of port cold-storage telemetry and customs clearance handoffs explains why highland flower and avocado exporters still lose freshness hours before vessels sail.",
+      "category": "investigations",
+      "subcategory": "Maritime & Trade",
+      "africaSubregion": "East Africa",
+      "format": "investigation",
+      "status": "published",
+      "featuredRank": "developing",
+      "editorsPick": true,
+      "authorId": "auth-cheruiyot",
+      "publishedAt": "2026-11-26T11:10:00Z",
+      "readingTimeMinutes": 9,
+      "heroImage": "",
+      "heroAlt": "Illustrative investigative plate showing Indian Ocean maritime cold-chain logistics",
+      "heroCaption": "Maritime cold-chain audit tracing dwell times between inland rail terminals and berth cranes.",
+      "heroCredit": "Meridian Investigations Graphics Desk",
+      "fallbackTheme": "maritime",
+      "tags": [
+        "Investigations",
+        "Mombasa",
+        "Trade",
+        "Agriculture",
+        "Kenya"
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For small-scale avocado and French-bean cooperatives in Murang’a and Nyeri, a sea container leaving Mombasa represents an entire season’s margin. Yet temperature logs reviewed in our demonstration audit illustrate how a single six-hour power transfer delay at port gates can shorten European supermarket shelf life by five days."
+        },
+        {
+          "type": "document",
+          "record": {
+            "id": "doc-port-01",
+            "title": "Illustrative Container Dwell-Time Audit Ledger",
+            "archiveRef": "MRD-INV-2026-04B (Demonstration Sample)",
+            "date": "October 2026",
+            "summary": "Composite customs release and reefer plug-in timestamp comparison across three coastal terminal gates.",
+            "excerpt": "Section 4.2: Automated pre-arrival phytosanitary clearance reduced average reefer dwell time from 29.4 hours to 11.8 hours where electronic certificates were matched prior to rail arrival.",
+            "annotation": "Investigations Desk Note: Single-window digital pre-clearance proves most effective when all three border agencies validate manifests concurrently rather than sequentially."
+          }
+        },
+        {
+          "type": "chart",
+          "chartType": "bar",
+          "title": "Container Dwell Time by Clearance Workflow (Illustrative)",
+          "subtitle": "Average hours from terminal gate-in to vessel loading",
+          "unit": "Hours",
+          "source": "Meridian Investigations Demonstration Dataset",
+          "dateLabel": "November 2026",
+          "isIllustrative": true,
+          "explanatoryNote": "Pre-arrival digital clearance trims thermal risk and port demurrage charges significantly.",
+          "primaryLabel": "Dwell Time (Hours)",
+          "data": [
+            {
+              "label": "Paper Manifest",
+              "value": 34
+            },
+            {
+              "label": "Split Agency Check",
+              "value": 25
+            },
+            {
+              "label": "Unified Pre-Clearance",
+              "value": 11
+            }
+          ]
+        }
+      ],
+      "relatedIds": [
+        "art-nairobi-transit",
+        "art-business-east-africa"
+      ],
+      "comments": [],
+      "isDemonstration": true,
+      "editionNote": "Meridian Demonstration Investigation — Illustrative primary document format."
+    },
+    {
+      "id": "art-politics-devolution",
+      "slug": "kenya-county-budgets-own-source-revenue-audit",
+      "title": "Twelve Years of Devolution: Why County Health Clinics Still Wait on Late Exchequer Releases",
+      "subheadline": "Lawmakers and county treasurers debate automated revenue sharing and digital procurement rules to stabilize local public services.",
+      "summary": "Across Kenya’s 47 counties, predictable quarterly disbursements and local digitised fee collection are reshaping whether rural clinics keep essential medicines stocked.",
+      "category": "politics",
+      "subcategory": "Devolution",
+      "africaSubregion": "Kenya",
+      "format": "analysis",
+      "status": "published",
+      "featuredRank": "developing",
+      "editorsPick": false,
+      "authorId": "auth-wanjiku",
+      "publishedAt": "2026-11-26T09:00:00Z",
+      "readingTimeMinutes": 6,
+      "heroImage": "",
+      "heroAlt": "Editorial plate representing Kenya county fiscal devolution analysis",
+      "heroCaption": "Fiscal transfers between the national exchequer and county assemblies remain central to service continuity.",
+      "heroCredit": "Meridian Political Desk",
+      "fallbackTheme": "kenya",
+      "tags": [
+        "Politics",
+        "Kenya",
+        "Devolution",
+        "Public Finance"
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "More than a decade after Kenya’s devolved governance system took effect, county hospitals and agricultural extension offices deliver the services citizens rely on most directly. Yet when national cash disbursements lag behind parliamentary schedules, county suppliers and medical supply agencies absorb the shock first."
+        },
+        {
+          "type": "paragraph",
+          "text": "Budget analysts point out that counties pairing digital own-source revenue portals with ring-fenced hospital facility accounts have sustained higher medicine availability even during national fiscal squeezes."
+        }
+      ],
+      "relatedIds": [
+        "art-nairobi-transit",
+        "art-health-clinics"
+      ],
+      "comments": [],
+      "isDemonstration": true,
+      "editionNote": "Meridian Demonstration Edition — Political analysis."
+    },
+    {
+      "id": "art-business-east-africa",
+      "slug": "instant-cross-border-payments-african-corridors",
+      "title": "Instant Shilling-to-Naira Rails: Central Banks Test Real-Time Pan-African Trade Settlement",
+      "subheadline": "Interoperable payment switches aim to lower foreign-exchange conversion fees for small importers trading within the continental free-trade area.",
+      "summary": "Rather than routing regional invoices through correspondent banks in New York or London, regional clearing pilots settle cross-border trade in local currencies.",
+      "category": "business",
+      "subcategory": "Fintech",
+      "africaSubregion": "West Africa",
+      "format": "report",
+      "status": "published",
+      "featuredRank": "standard",
+      "editorsPick": false,
+      "authorId": "auth-mensah",
+      "publishedAt": "2026-11-25T16:45:00Z",
+      "readingTimeMinutes": 5,
+      "heroImage": "",
+      "heroAlt": "Editorial plate representing Pan-African cross-border financial settlement",
+      "heroCaption": "Local-currency clearing networks reduce working capital delays for cross-border SMEs.",
+      "heroCredit": "Meridian Business Desk",
+      "fallbackTheme": "finance",
+      "tags": [
+        "Business",
+        "Africa",
+        "Fintech",
+        "AfCFTA",
+        "West Africa"
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a textile exporter in Nairobi selling to a wholesaler in Accra or Lagos, an invoice often spent days bouncing through hard-currency correspondent accounts, losing three to five percent to layered foreign exchange spreads."
+        },
+        {
+          "type": "paragraph",
+          "text": "Continental settlement platforms backed by African central banks are now testing direct liquidity pools that net regional trade balances at the end of each trading day."
+        }
+      ],
+      "relatedIds": [
+        "art-mombasa-investigation",
+        "art-africa-regional-outlook"
+      ],
+      "comments": [],
+      "isDemonstration": true,
+      "editionNote": "Meridian Demonstration Edition — Business report."
+    },
+    {
+      "id": "art-africa-regional-outlook",
+      "slug": "continental-rail-minerals-urbanization-africa-brief",
+      "title": "Six Regions in Motion: How Coastal Ports, Agri-Processing Zones, and Digital Grids Are Redrawing Africa’s Map",
+      "subheadline": "From Lobito’s Atlantic rail corridor to North African green hydrogen ports and East African geothermal clusters, regional integration is shifting to physical logistics.",
+      "summary": "A pan-continental briefing examining infrastructure, demographic shifts, and civic institutions across North, West, Central, East, and Southern Africa.",
+      "category": "africa",
+      "subcategory": "East Africa",
+      "africaSubregion": "Central Africa",
+      "format": "explainer",
+      "status": "published",
+      "featuredRank": "standard",
+      "editorsPick": true,
+      "authorId": "auth-omondi",
+      "publishedAt": "2026-11-25T13:30:00Z",
+      "readingTimeMinutes": 7,
+      "heroImage": "/src/assets/images/africa_turkana_wind_1795798549408.jpg",
+      "heroAlt": "Wind turbines spanning East African plains representing continental infrastructure corridors",
+      "heroCaption": "Regional power pools and rail corridors increasingly link inland manufacturing to coastal gateways.",
+      "heroCredit": "Meridian Editorial Archive",
+      "tags": [
+        "Africa",
+        "Infrastructure",
+        "Trade",
+        "Regional Affairs"
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Across the continent, economic corridors are increasingly defined not by colonial-era single-commodity extraction lines, but by regional power interconnectors, cross-border fiber rings, and agro-industrial processing parks."
+        },
+        {
+          "type": "map",
+          "title": "Continental Regional Desks & Infrastructure Nodes",
+          "subtitle": "Select a region to explore Meridian’s demonstration coverage across Africa",
+          "source": "Meridian Africa Desk (Illustrative Map)",
+          "isIllustrative": true
+        }
+      ],
+      "relatedIds": [
+        "art-business-east-africa",
+        "art-turkana-grid"
+      ],
+      "comments": [],
+      "isDemonstration": true,
+      "editionNote": "Meridian Demonstration Edition — Pan-African overview."
+    },
+    {
+      "id": "art-science-rift",
+      "slug": "east-african-rift-deep-crust-sensors",
+      "title": "Listening Beneath the Rift: Dense Seismic Arrays Map Magma Chambers and Geothermal Reservoirs",
+      "subheadline": "Earth scientists deploying solar-powered seismometers across Kenya and Ethiopia are sharpening both geothermal drilling accuracy and fault monitoring.",
+      "summary": "Subsurface imaging along the Gregory Rift reveals how deep hydrothermal plumes migrate beneath Olkaria and Menengai.",
+      "category": "science",
+      "subcategory": "Earth Sciences",
+      "africaSubregion": "East Africa",
+      "format": "report",
+      "status": "published",
+      "featuredRank": "standard",
+      "editorsPick": false,
+      "authorId": "auth-omondi",
+      "publishedAt": "2026-11-25T10:15:00Z",
+      "readingTimeMinutes": 5,
+      "heroImage": "/src/assets/images/tech_photonics_lab_1795798549283.jpg",
+      "heroAlt": "Precision scientific optical instrumentation used in geophysical monitoring",
+      "heroCaption": "Optical fiber strain sensing complements broadband seismometers along active rift valleys.",
+      "heroCredit": "Meridian Science Desk",
+      "fallbackTheme": "science",
+      "tags": [
+        "Science",
+        "Geology",
+        "Rift Valley",
+        "Kenya"
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Along the floor of the Great Rift Valley, continental plates are slowly pulling apart at millimeters per year, bringing superheated rock close enough to groundwater aquifers to power one of the world’s cleanest electricity grids."
+        }
+      ],
+      "relatedIds": [
+        "art-turkana-grid",
+        "art-photonics-breakthrough"
+      ],
+      "comments": [],
+      "isDemonstration": true,
+      "editionNote": "Meridian Demonstration Edition — Science dispatch."
+    },
+    {
+      "id": "art-health-clinics",
+      "slug": "regional-vaccine-fill-finish-manufacturing-africa",
+      "title": "From Fill-and-Finish to Formulation: Building Resilient Vaccine Supply Chains Closer to Clinics",
+      "subheadline": "Public health institutes in Kigali, Nairobi, and Dakar are coordinating cold-chain standards and regulatory harmonization to prevent import bottlenecks.",
+      "summary": "Regional medicines regulators are streamlining joint inspections so domestic vaccine and diagnostic plants can serve multiple neighboring health systems.",
+      "category": "health",
+      "subcategory": "Public Health",
+      "africaSubregion": "East Africa",
+      "format": "report",
+      "status": "published",
+      "featuredRank": "standard",
+      "editorsPick": false,
+      "authorId": "auth-wanjiku",
+      "publishedAt": "2026-11-24T17:00:00Z",
+      "readingTimeMinutes": 6,
+      "heroImage": "",
+      "heroAlt": "Editorial plate representing regional public health and vaccine logistics",
+      "heroCaption": "Coordinated regulatory approvals shorten distribution timelines between regional laboratories and rural clinics.",
+      "heroCredit": "Meridian Health Desk",
+      "fallbackTheme": "health",
+      "tags": [
+        "Health",
+        "Biotech",
+        "Kenya",
+        "Rwanda",
+        "Public Health"
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A vaccine vial produced inside a regional sterile facility still faces an administrative journey before reaching a county dispensary. Harmonizing quality-assurance filings under continental medicines frameworks is proving as critical as cleanroom hardware."
+        }
+      ],
+      "relatedIds": [
+        "art-politics-devolution"
+      ],
+      "comments": [],
+      "isDemonstration": true,
+      "editionNote": "Meridian Demonstration Edition — Health report."
+    },
+    {
+      "id": "art-entertainment-cinema",
+      "slug": "nairobi-independent-cinema-co-productions",
+      "title": "Beyond Streaming Algorithms: East African Filmmakers Build Independent Theatre & Co-Production Circuits",
+      "subheadline": "Directors and sound designers in Nairobi, Kampala, and Zanzibar are pooling regional funding to premiere Swahili and multilingual features on big screens.",
+      "summary": "As global streaming commissioners tighten budgets, local cinema collectives are cultivating sustainable theatrical runs and regional festival alliances.",
+      "category": "entertainment",
+      "subcategory": "Cinema",
+      "africaSubregion": "East Africa",
+      "format": "report",
+      "status": "published",
+      "featuredRank": "standard",
+      "editorsPick": false,
+      "authorId": "auth-hassan",
+      "publishedAt": "2026-11-24T12:20:00Z",
+      "readingTimeMinutes": 5,
+      "heroImage": "/src/assets/images/culture_lamu_coast_1795798549109.jpg",
+      "heroAlt": "Historic East African coastal architecture featured in regional cinema location scouting",
+      "heroCaption": "Coastal and highland locations anchor a wave of multilingual East African independent features.",
+      "heroCredit": "Meridian Culture & Arts Desk",
+      "tags": [
+        "Entertainment",
+        "Cinema",
+        "Culture",
+        "Kenya"
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Across community screening rooms from Kibera to Stone Town, packed weekend premieres are proving that audiences will pay for grounded local storytelling when ticket pricing and neighborhood access match real incomes."
+        }
+      ],
+      "relatedIds": [
+        "art-lamu-archival-coast"
+      ],
+      "comments": [],
+      "isDemonstration": true,
+      "editionNote": "Meridian Demonstration Edition — Entertainment feature."
+    },
+    {
+      "id": "art-sport-iten-athletics",
+      "slug": "iten-high-altitude-biomechanics-training-camp",
+      "title": "Red Clay and Thin Air: How Iten’s Training Camps Are Blending Tradition With Sports Biomechanics",
+      "subheadline": "At 2,400 meters above sea level in Elgeyo Marakwet, coaches and physiologists pair dawn tempo runs with lactate telemetry and athlete welfare reforms.",
+      "summary": "Generations of distance champions have trained along Iten’s red dirt trails; now sports science labs and governance safeguards are reshaping athlete longevity.",
+      "category": "sport",
+      "subcategory": "Athletics",
+      "africaSubregion": "Kenya",
+      "format": "report",
+      "status": "published",
+      "featuredRank": "standard",
+      "editorsPick": false,
+      "authorId": "auth-cheruiyot",
+      "publishedAt": "2026-11-24T08:15:00Z",
+      "readingTimeMinutes": 6,
+      "heroImage": "",
+      "heroAlt": "Editorial plate representing high-altitude distance running in Iten, Kenya",
+      "heroCaption": "High-altitude endurance preparation in Elgeyo Marakwet pairs group discipline with modern recovery monitoring.",
+      "heroCredit": "Meridian Sport Desk",
+      "fallbackTheme": "sport",
+      "tags": [
+        "Sport",
+        "Athletics",
+        "Kenya",
+        "Iten"
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "At 6:00 a.m. along the Kamariny ridge, mist drifts off the Kerio Valley escarpment as dozens of runners move in silent, rhythmic packs. What has sustained Iten for decades is not altitude alone, coaches insist, but the communal pacing culture that sharpens every session."
+        }
+      ],
+      "relatedIds": [
+        "art-health-clinics"
+      ],
+      "comments": [],
+      "isDemonstration": true,
+      "editionNote": "Meridian Demonstration Edition — Sports feature."
+    },
+    {
+      "id": "art-opinion-digital-sovereignty",
+      "slug": "opinion-public-interest-journalism-open-standards",
+      "title": "Opinion: Why Independent Newsrooms Must Treat Data Transparency as Core Editorial Infrastructure",
+      "subheadline": "When public budgets, climate treaties, and AI-assisted systems grow harder to inspect, newsrooms earn trust by showing their primary sources.",
+      "summary": "Editorial commentary on why separating verified reporting from opinion, disclosing illustrative models, and preserving primary archives matters more than speed.",
+      "category": "opinion",
+      "subcategory": "Editorial Board",
+      "format": "opinion",
+      "status": "published",
+      "featuredRank": "standard",
+      "editorsPick": true,
+      "authorId": "auth-lindqvist",
+      "publishedAt": "2026-11-23T19:00:00Z",
+      "readingTimeMinutes": 5,
+      "heroImage": "",
+      "heroAlt": "Editorial commentary plate on journalism transparency",
+      "heroCaption": "Signed commentary from Meridian’s editorial board.",
+      "heroCredit": "Meridian Opinion Desk",
+      "fallbackTheme": "finance",
+      "tags": [
+        "Opinion",
+        "Journalism",
+        "Transparency",
+        "Media"
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Speed once served as the ultimate currency of digital news. Yet readers surrounded by automated summaries and breathless social alerts no longer struggle to find fast headlines; they struggle to determine which claims rest on verifiable documents and which rest on conjecture."
+        },
+        {
+          "type": "pullquote",
+          "quote": "Credibility is built when a newsroom clearly labels what is confirmed fact, what is signed commentary, and where data remains incomplete.",
+          "attribution": "Meridian Editorial Standards Charter"
+        }
+      ],
+      "relatedIds": [
+        "art-mombasa-investigation",
+        "art-explainer-sovereign-debt"
+      ],
+      "comments": [],
+      "isDemonstration": true,
+      "editionNote": "Signed Opinion — Distinct from Meridian news reporting."
+    },
+    {
+      "id": "art-explainer-sovereign-debt",
+      "slug": "explainer-how-sovereign-eurobonds-and-local-treasury-bills-work",
+      "title": "Explainer: How Sovereign Eurobonds, Concessional Loans, and Domestic Treasury Bills Shape National Budgets",
+      "subheadline": "A clear visual breakdown of borrowing costs, currency mismatch risk, and why interest payments compete directly with infrastructure spending.",
+      "summary": "Understanding the mechanics of public debt service, maturity walls, and domestic versus external borrowing without financial jargon.",
+      "category": "explainers",
+      "subcategory": "Economy",
+      "format": "explainer",
+      "status": "published",
+      "featuredRank": "standard",
+      "editorsPick": false,
+      "authorId": "auth-mensah",
+      "publishedAt": "2026-11-23T14:00:00Z",
+      "readingTimeMinutes": 7,
+      "heroImage": "",
+      "heroAlt": "Editorial explainer plate on sovereign debt structure",
+      "heroCaption": "Visualizing sovereign maturity walls and currency exposure.",
+      "heroCredit": "Meridian Explainers Desk",
+      "fallbackTheme": "finance",
+      "tags": [
+        "Explainers",
+        "Business",
+        "Economy",
+        "Kenya",
+        "World"
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every national budget balances two distinct ledgers: what a government collects in taxes and fees, and what it borrows to bridge development investments or refinance maturing obligations. How that borrowing is split between local currency and foreign currency determines how vulnerable households are to exchange-rate swings."
+        },
+        {
+          "type": "faq",
+          "title": "Key Questions on Sovereign Borrowing",
+          "items": [
+            {
+              "question": "Why does foreign-currency debt feel heavier when a local currency weakens?",
+              "answer": "Taxes are collected in local currency (such as Kenyan shillings), while Eurobond coupons must be paid in US dollars or euros—meaning depreciation instantly raises the local budget cost of servicing the same principal."
+            },
+            {
+              "question": "What is the trade-off with borrowing heavily from domestic banks?",
+              "answer": "Domestic Treasury bills eliminate currency mismatch, but high government yields can crowd out commercial lending to small businesses and manufacturers."
+            }
+          ]
+        }
+      ],
+      "relatedIds": [
+        "art-geneva-climate",
+        "art-business-east-africa"
+      ],
+      "comments": [],
+      "isDemonstration": true,
+      "editionNote": "Meridian Demonstration Explainer — Visual civic finance guide."
+    }
+  ],
+  "authors": [
+    {
+      "id": "auth-wanjiku",
+      "name": "Wanjiku Kamau",
+      "role": "East Africa Bureau Chief",
+      "desk": "Kenya & Regional Policy",
+      "bio": "Covers infrastructure financing, parliamentary oversight, and urban transit policy across Nairobi and Kampala.",
+      "location": "Nairobi",
+      "initials": "WK"
+    },
+    {
+      "id": "auth-omondi",
+      "name": "David Omondi",
+      "role": "Senior Energy & Climate Correspondent",
+      "desk": "Environment & Infrastructure",
+      "bio": "Reports on geothermal expansion, wind corridors in northern Kenya, and East African power pool integration.",
+      "location": "Nakuru / Nairobi",
+      "initials": "DO"
+    },
+    {
+      "id": "auth-lindqvist",
+      "name": "Clara Lindqvist",
+      "role": "Diplomatic & Multilateral Editor",
+      "desk": "World & Geneva Desk",
+      "bio": "Specializes in multilateral trade treaties, sovereign climate funds, and UN specialized agency negotiations.",
+      "location": "Geneva",
+      "initials": "CL"
+    },
+    {
+      "id": "auth-mensah",
+      "name": "Kwame Mensah",
+      "role": "Technology & Industrial Policy Reporter",
+      "desk": "Science & Technology",
+      "bio": "Covers semiconductor manufacturing, optical networking, and cross-border digital payment rails in Africa and Europe.",
+      "location": "Accra / London",
+      "initials": "KM"
+    },
+    {
+      "id": "auth-hassan",
+      "name": "Amina Hassan",
+      "role": "Culture & Coastal Heritage Critic",
+      "desk": "Culture & Society",
+      "bio": "Writes on Indian Ocean architecture, Swahili archival preservation, and contemporary East African literature.",
+      "location": "Mombasa / Lamu",
+      "initials": "AH"
+    },
+    {
+      "id": "auth-cheruiyot",
+      "name": "Kiprop Cheruiyot",
+      "role": "Investigations & Data Editor",
+      "desk": "Meridian Investigations",
+      "bio": "Leads document-based reporting on port logistics, public procurement ledgers, and high-altitude sports governance.",
+      "location": "Nairobi",
+      "initials": "KC"
+    }
+  ],
+  "categories": [
+    {
+      "slug": "world",
+      "name": "World",
+      "description": "International diplomacy, cross-border trade, multilateral institutions, and shifting geopolitical alignments.",
+      "subcategories": [
+        "Diplomacy",
+        "Europe",
+        "Asia-Pacific",
+        "Americas",
+        "Multilateral"
+      ],
+      "accentTone": "blue"
+    },
+    {
+      "slug": "africa",
+      "name": "Africa",
+      "description": "Continental reporting across East, West, Central, Southern, and North Africa covering governance, commerce, and society.",
+      "subcategories": [
+        "East Africa",
+        "West Africa",
+        "Central Africa",
+        "Southern Africa",
+        "North Africa"
+      ],
+      "accentTone": "persimmon"
+    },
+    {
+      "slug": "kenya",
+      "name": "Kenya",
+      "description": "Dedicated national and county-level reporting from Nairobi, Mombasa, Kisumu, Eldoret, and the Rift Valley.",
+      "subcategories": [
+        "Governance",
+        "County Affairs",
+        "Infrastructure",
+        "Agriculture",
+        "Education"
+      ],
+      "accentTone": "persimmon"
+    },
+    {
+      "slug": "politics",
+      "name": "Politics",
+      "description": "Parliamentary scrutiny, constitutional policy, electoral institutions, and public-sector accountability.",
+      "subcategories": [
+        "Parliament",
+        "Policy",
+        "Devolution",
+        "Judiciary"
+      ],
+      "accentTone": "blue"
+    },
+    {
+      "slug": "business",
+      "name": "Business",
+      "description": "Capital markets, sovereign debt, mobile finance, regional logistics corridors, and central banking.",
+      "subcategories": [
+        "Markets",
+        "Fintech",
+        "Trade",
+        "Energy Economics"
+      ],
+      "accentTone": "ink"
+    },
+    {
+      "slug": "technology",
+      "name": "Technology",
+      "description": "Digital public infrastructure, submarine cables, semiconductor supply chains, and civic technology.",
+      "subcategories": [
+        "Connectivity",
+        "Semiconductors",
+        "AI Governance",
+        "Civic Tech"
+      ],
+      "accentTone": "blue"
+    },
+    {
+      "slug": "science",
+      "name": "Science",
+      "description": "Optical physics, geothermal geology, conservation genetics, and peer-reviewed discovery.",
+      "subcategories": [
+        "Physics",
+        "Earth Sciences",
+        "Astronomy",
+        "Research Policy"
+      ],
+      "accentTone": "blue"
+    },
+    {
+      "slug": "health",
+      "name": "Health",
+      "description": "Public health systems, vaccine manufacturing capacity, epidemiology, and rural clinic financing.",
+      "subcategories": [
+        "Public Health",
+        "Biotech",
+        "Epidemiology",
+        "Nutrition"
+      ],
+      "accentTone": "sage"
+    },
+    {
+      "slug": "environment",
+      "name": "Environment",
+      "description": "Climate adaptation, Rift Valley hydrology, wind and geothermal grids, and coastal conservation.",
+      "subcategories": [
+        "Clean Energy",
+        "Water Systems",
+        "Biodiversity",
+        "Climate Finance"
+      ],
+      "accentTone": "sage"
+    },
+    {
+      "slug": "culture",
+      "name": "Culture",
+      "description": "Swahili coastal heritage, contemporary architecture, literary publishing, and museum preservation.",
+      "subcategories": [
+        "Architecture",
+        "Heritage",
+        "Literature",
+        "Visual Arts"
+      ],
+      "accentTone": "persimmon"
+    },
+    {
+      "slug": "entertainment",
+      "name": "Entertainment",
+      "description": "East African cinema, independent music production, broadcast drama, and festival curation.",
+      "subcategories": [
+        "Cinema",
+        "Music",
+        "Television",
+        "Festivals"
+      ],
+      "accentTone": "ink"
+    },
+    {
+      "slug": "sport",
+      "name": "Sport",
+      "description": "High-altitude athletics in Eldoret and Iten, continental football governance, and Olympic preparation.",
+      "subcategories": [
+        "Athletics",
+        "Football",
+        "Rugby",
+        "Sports Governance"
+      ],
+      "accentTone": "persimmon"
+    },
+    {
+      "slug": "opinion",
+      "name": "Opinion",
+      "description": "Signed commentary, institutional editorials, and guest essays clearly separated from news reporting.",
+      "subcategories": [
+        "Editorial Board",
+        "Guest Essays",
+        "Columnists"
+      ],
+      "accentTone": "ink"
+    },
+    {
+      "slug": "investigations",
+      "name": "Investigations",
+      "description": "Document-led accountability journalism examining maritime procurement, public finance, and supply chains.",
+      "subcategories": [
+        "Maritime & Trade",
+        "Public Procurement",
+        "Environmental Audits"
+      ],
+      "accentTone": "persimmon"
+    },
+    {
+      "slug": "explainers",
+      "name": "Explainers",
+      "description": "Structured visual guides, timelines, and data breakdowns unpacking complex regional and global systems.",
+      "subcategories": [
+        "Economy",
+        "Geopolitics",
+        "Energy Grids",
+        "Constitutional Law"
+      ],
+      "accentTone": "blue"
+    }
+  ],
+  "breaking": {
+    "active": true,
+    "label": "Demonstration Desk",
+    "headline": "East African grid regulators publish unified cross-border tariff framework for geothermal and wind dispatch",
+    "updatedAt": "2026-11-27T08:20:00Z",
+    "articleSlug": "rift-valley-clean-grid-corridor",
+    "isDemonstration": true
+  },
+  "liveEvents": [
+    {
+      "id": "live-eac-energy",
+      "slug": "east-africa-energy-grid-summit-nairobi",
+      "title": "East African Energy & Clean Grid Ministerial Briefing — Nairobi",
+      "overview": "Demonstration live coverage following regional energy regulators, grid operators, and utility planners reviewing cross-border dispatch tariffs and storage investments.",
+      "category": "kenya",
+      "location": "KICC, Nairobi",
+      "isActive": true,
+      "isDemonstration": true,
+      "startedAt": "2026-11-27T05:30:00Z",
+      "lastUpdatedAt": "2026-11-27T08:40:00Z",
+      "heroImage": "/src/assets/images/lead_nairobi_skyline_1795798550245.jpg",
+      "keyDevelopments": [
+        "Regional regulators table harmonized wheeling charges for overnight wind and geothermal surplus.",
+        "Utility engineers outline substation automation targets across Kenya–Uganda–Tanzania interconnectors.",
+        "County industrial parks request predictable off-peak green manufacturing tariffs."
+      ],
+      "updates": [
+        {
+          "id": "lu-3",
+          "timestamp": "2026-11-27T08:40:00Z",
+          "reporterName": "David Omondi",
+          "reporterRole": "Energy Correspondent",
+          "headline": "Technical committee releases draft wheeling tariff schedule for night-time surplus",
+          "body": "Working group delegates circulated a 14-page draft outlining how surplus geothermal and Lake Turkana wind power can be wheeled across borders during 23:00–05:00 EAT without triggering penalty imbalances.",
+          "isKeyDevelopment": true,
+          "location": "Nairobi"
+        },
+        {
+          "id": "lu-2",
+          "timestamp": "2026-11-27T07:50:00Z",
+          "reporterName": "Wanjiku Kamau",
+          "reporterRole": "Bureau Chief",
+          "headline": "Municipal transit authorities make the case for depot-level battery charging windows",
+          "body": "Metropolitan bus planners told the morning panel that standardized depot metering between midnight and 4:30 a.m. could cut electric fleet operating expenses while stabilizing baseload demand.",
+          "isKeyDevelopment": false,
+          "location": "Nairobi"
+        },
+        {
+          "id": "lu-1",
+          "timestamp": "2026-11-27T06:15:00Z",
+          "reporterName": "David Omondi",
+          "reporterRole": "Energy Correspondent",
+          "headline": "Opening session focuses on cutting transmission line losses across northern corridors",
+          "body": "Delegates opened the technical session by reviewing recent curtailment metrics and prioritizing synchronous condensers at key Rift Valley substations.",
+          "isKeyDevelopment": true,
+          "location": "Nairobi"
+        }
+      ],
+      "relatedArticleIds": [
+        "art-turkana-grid",
+        "art-nairobi-transit"
+      ]
+    },
+    {
+      "id": "live-geneva-trade",
+      "slug": "geneva-climate-resilience-finance-forum",
+      "title": "Geneva Climate Finance & Debt Covenant Working Session",
+      "overview": "Demonstration live log tracking multilateral development bank announcements on climate-triggered debt pause clauses.",
+      "category": "world",
+      "location": "Geneva",
+      "isActive": false,
+      "isDemonstration": true,
+      "startedAt": "2026-11-26T09:00:00Z",
+      "lastUpdatedAt": "2026-11-26T17:30:00Z",
+      "heroImage": "/src/assets/images/world_geneva_diplomacy_1795798549716.jpg",
+      "keyDevelopments": [
+        "Three regional development lenders endorse standardized disaster-clause drafting language.",
+        "Insurance pools propose parametric rainfall triggers linked to satellite soil-moisture indices."
+      ],
+      "updates": [
+        {
+          "id": "lu-g2",
+          "timestamp": "2026-11-26T17:30:00Z",
+          "reporterName": "Clara Lindqvist",
+          "reporterRole": "Diplomatic Editor",
+          "headline": "Closing communiqué sets 90-day technical consultation window for sovereign issuers",
+          "body": "Finance ministry lawyers agreed to publish model term sheets ahead of spring multilateral meetings.",
+          "isKeyDevelopment": true,
+          "location": "Geneva"
+        }
+      ],
+      "relatedArticleIds": [
+        "art-geneva-climate"
+      ]
+    }
+  ],
+  "multimedia": [
+    {
+      "id": "mm-vid-nairobi",
+      "slug": "video-nairobi-transit-corridor-report",
+      "mediaType": "video",
+      "collection": "East Africa Corridors",
+      "format": "Documentary",
+      "title": "Five A.M. on Thika Road: Inside Nairobi’s Commuter Economy",
+      "description": "A visual report tracing commuters, bus cooperative dispatchers, and electric fleet pilots from dawn rush hour to evening grid dispatch.",
+      "durationSeconds": 185,
+      "durationLabel": "03:05",
+      "publishedAt": "2026-11-27T07:00:00Z",
+      "category": "kenya",
+      "hostOrProducer": "Directed by Wanjiku Kamau",
+      "thumbnail": "/src/assets/images/lead_nairobi_skyline_1795798550245.jpg",
+      "audioUrl": "/api/media/audio/nairobi-briefing.wav",
+      "captions": [
+        {
+          "startSec": 0,
+          "endSec": 6,
+          "text": "[00:00] Dawn breaks over Nairobi’s eastern commuter belt as buses queue for central lanes."
+        },
+        {
+          "startSec": 6,
+          "endSec": 12,
+          "text": "[00:06] Over four million trips cross this metropolitan basin every working day."
+        },
+        {
+          "startSec": 12,
+          "endSec": 20,
+          "text": "[00:12] Dedicated electric bus corridors rely directly on Kenya’s geothermal baseload."
+        }
+      ],
+      "transcriptExcerpt": "Every morning before 5:30 a.m., thousands of commuters converge on Nairobi’s radial highways. In this Meridian visual briefing, our Kenya desk examines why signal priority and depot charging matter as much as new tarmac.",
+      "isDemonstration": true
+    },
+    {
+      "id": "mm-vid-turkana",
+      "slug": "video-turkana-wind-grid-explainer",
+      "mediaType": "video",
+      "collection": "Energy & Climate",
+      "format": "Explainer",
+      "title": "How Northern Kenya’s Night Wind Powers Industrial Manufacturing",
+      "description": "Visualizing the 438-kilometer transmission spine from Lake Turkana to Suswa substation and regional East African power pools.",
+      "durationSeconds": 142,
+      "durationLabel": "02:22",
+      "publishedAt": "2026-11-26T16:00:00Z",
+      "category": "environment",
+      "hostOrProducer": "Produced by David Omondi",
+      "thumbnail": "/src/assets/images/africa_turkana_wind_1795798549408.jpg",
+      "audioUrl": "/api/media/audio/turkana-explainer.wav",
+      "captions": [
+        {
+          "startSec": 0,
+          "endSec": 6,
+          "text": "[00:00] Desert thermal currents accelerate overnight through the Turkana wind corridor."
+        },
+        {
+          "startSec": 6,
+          "endSec": 14,
+          "text": "[00:06] High-voltage lines carry clean megawatts southward into the national grid."
+        }
+      ],
+      "transcriptExcerpt": "While solar parks peak at noon, Lake Turkana’s wind turbines generate strongly after midnight—making cross-border demand matching essential.",
+      "isDemonstration": true
+    },
+    {
+      "id": "mm-pod-meridian-daily",
+      "slug": "podcast-meridian-daily-global-east-africa-brief",
+      "mediaType": "audio",
+      "collection": "The Meridian Briefing",
+      "format": "Audio Briefing",
+      "title": "The Meridian Briefing: Nairobi Grid Talks, Geneva Debt Clauses & Lamu Guilds",
+      "description": "A concise editorial audio briefing covering today’s top stories across East Africa, multilateral finance, and coastal preservation.",
+      "durationSeconds": 120,
+      "durationLabel": "02:00",
+      "publishedAt": "2026-11-27T06:00:00Z",
+      "category": "africa",
+      "hostOrProducer": "Hosted by Wanjiku Kamau & Clara Lindqvist",
+      "thumbnail": "/src/assets/images/world_geneva_diplomacy_1795798549716.jpg",
+      "audioUrl": "/api/media/audio/meridian-daily.wav",
+      "captions": [
+        {
+          "startSec": 0,
+          "endSec": 8,
+          "text": "Welcome to the Meridian Briefing—synthesized demonstration audio track for player testing."
+        }
+      ],
+      "transcriptExcerpt": "In today’s edition: East African power regulators examine night-time wheeling tariffs in Nairobi, negotiators in Geneva draft climate-triggered debt pauses, and Lamu stoneworkers open a new coastal restoration guild.",
+      "isDemonstration": true
+    },
+    {
+      "id": "mm-pod-investigations",
+      "slug": "podcast-cold-chain-audit-episode",
+      "mediaType": "audio",
+      "collection": "Ledger & Line",
+      "format": "Podcast",
+      "title": "Ledger & Line: Following One Avocado Container From Murang’a to Mombasa",
+      "description": "Investigations editor Kiprop Cheruiyot unpacks how customs pre-clearance and cold-storage telemetry shape agricultural export incomes.",
+      "durationSeconds": 160,
+      "durationLabel": "02:40",
+      "publishedAt": "2026-11-26T10:00:00Z",
+      "category": "investigations",
+      "hostOrProducer": "Hosted by Kiprop Cheruiyot",
+      "thumbnail": "/src/assets/images/culture_lamu_coast_1795798549109.jpg",
+      "audioUrl": "/api/media/audio/ledger-and-line.wav",
+      "captions": [
+        {
+          "startSec": 0,
+          "endSec": 8,
+          "text": "Ledger & Line podcast episode — synthesized demonstration audio stream."
+        }
+      ],
+      "transcriptExcerpt": "In this episode of Ledger & Line, we walk through port dwell-time logs and speak with horticultural cooperatives on how digital border clearance preserves produce quality.",
+      "isDemonstration": true
+    }
+  ],
+  "users": [],
+  "adminClaimed": false
+}
